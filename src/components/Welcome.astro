@@ -1,31 +1,11 @@
+---
+import Hero from './Hero.astro';
+---
+
 <div class="page">
-	<header class="nav">
-		<a href="/" class="brand">
-			<span class="mark" aria-hidden="true">F</span>
-			Firhan Lab
-		</a>
-		<nav>
-			<a href="https://docs.astro.build">Docs</a>
-			<a class="button button-primary" href="https://docs.astro.build/en/getting-started/">
-				Get started
-			</a>
-		</nav>
-	</header>
+	<Hero />
 
 	<main>
-		<section class="hero">
-			<p class="eyebrow">Welcome</p>
-			<h1>Ideas, experiments, and things worth building.</h1>
-			<p class="lede">
-				To get started, open the <code>src/pages</code> directory in your project and make this page
-				your own.
-			</p>
-			<div class="actions">
-				<a class="button button-primary" href="https://docs.astro.build">Read the docs</a>
-				<a class="button button-secondary" href="https://astro.build/chat">Join the community</a>
-			</div>
-		</section>
-
 		<section class="grid">
 			<article class="card">
 				<h2>Write</h2>
@@ -47,108 +27,24 @@
 
 <style>
 	.page {
-		max-width: 1080px;
+		max-width: 1248px;
 		margin: 0 auto;
 		padding: 0 24px;
 		min-height: 100vh;
 		display: flex;
 		flex-direction: column;
-	}
-
-	.nav {
-		display: flex;
-		align-items: center;
-		justify-content: space-between;
-		padding: 20px 0;
-	}
-
-	.brand {
-		display: flex;
-		align-items: center;
-		gap: 10px;
-		font-family: var(--font-serif);
-		font-size: 20px;
-		text-decoration: none;
-	}
-
-	.mark {
-		display: grid;
-		place-items: center;
-		width: 28px;
-		height: 28px;
-		border-radius: 8px;
-		background: var(--accent);
-		color: var(--accent-contrast);
-		font: 600 15px/1 var(--font-sans);
-	}
-
-	nav {
-		display: flex;
-		align-items: center;
-		gap: 20px;
-	}
-
-	nav > a:not(.button) {
-		color: var(--text-muted);
-		text-decoration: none;
-		font-size: 15px;
-	}
-
-	nav > a:not(.button):hover {
-		color: var(--text);
+		overflow-x: clip;
 	}
 
 	main {
 		flex: 1;
 	}
 
-	.hero {
-		max-width: 760px;
-		margin: 0 auto;
-		padding: 96px 0 72px;
-		text-align: center;
-	}
-
-	.eyebrow {
-		color: var(--accent-strong);
-		font-weight: 500;
-		font-size: 14px;
-		letter-spacing: 0.04em;
-		text-transform: uppercase;
-		margin: 0 0 16px;
-	}
-
-	h1 {
-		font-size: clamp(2.5rem, 6vw, 4rem);
-	}
-
-	.lede {
-		color: var(--text-muted);
-		font-size: 18px;
-		margin: 0 auto 32px;
-		max-width: 560px;
-	}
-
-	.lede code {
-		background: var(--surface-muted);
-		border: 1px solid var(--border);
-		border-radius: 6px;
-		padding: 2px 6px;
-		color: var(--accent-strong);
-	}
-
-	.actions {
-		display: flex;
-		gap: 12px;
-		justify-content: center;
-		flex-wrap: wrap;
-	}
-
 	.grid {
 		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 		gap: 16px;
-		padding-bottom: 72px;
+		padding: 24px 0 72px;
 	}
 
 	.card h2 {
@@ -170,14 +66,6 @@
 	@media (max-width: 640px) {
 		.page {
 			padding: 0 16px;
-		}
-
-		nav > a:not(.button) {
-			display: none;
-		}
-
-		.hero {
-			padding: 56px 0 48px;
 		}
 	}
 </style>
